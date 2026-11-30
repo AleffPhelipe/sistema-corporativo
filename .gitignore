@@ -1,0 +1,19 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Credenciais e configuracoes locais
+.env
+.env.*
+application-local.properties
+
+# Logs
+*.log
